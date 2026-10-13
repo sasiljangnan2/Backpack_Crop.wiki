@@ -22,5 +22,5 @@
 
 ## 설계 문서
 
-- [ERD](https://github.com/sasiljangnan2/Backpack_Crop/blob/main/docs/erd/README.md)
-- [API 명세](https://github.com/sasiljangnan2/Backpack_Crop/blob/main/docs/api/README.md)
+- [[ERD]]: 앱이 저장하는 데이터(테이블)와 관계
+- [[API 명세|API-명세]]: 앱과 서버가 주고받는 요청·응답

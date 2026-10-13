@@ -13,5 +13,5 @@
 - [[Spring 컨벤션|백엔드-Spring-컨벤션]]
 
 **설계**
-- [ERD](https://github.com/sasiljangnan2/Backpack_Crop/blob/main/docs/erd/README.md)
-- [API 명세](https://github.com/sasiljangnan2/Backpack_Crop/blob/main/docs/api/README.md)
+- [[ERD]]
+- [[API 명세|API-명세]]
